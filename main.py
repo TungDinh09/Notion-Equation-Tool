@@ -21,7 +21,7 @@ SUPPORTED_TYPES = [
     "numbered_list_item"
 ]
 
-MAX_WORKERS = os.getenv("MAX_WORKERS")
+MAX_WORKERS = int(os.getenv("MAX_WORKERS"))
 
 processed = 0
 
